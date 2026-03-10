@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Pętla for</title>
+</head>
+<body>
+
+<p id="wynik"></p>
+
+<script>
+let tablica = ["Opel", "Sejak", "Dacia", "BMW", "MECEDES"];
+
+let wynik = document.getElementById("wynik");
+
+for (let i = 0; i < tablica.length; i++) {
+    wynik.innerHTML += (i + 1) + ". " + tablica[i] + "<br>";
+}
+</script>
+
+</body>
+</html>
